@@ -25,16 +25,13 @@ Passionate about using Machine Learning to advance mental health solutions and t
 
 
 ### 🛠️ Skills & Tools:
-- 💻 Programming: Python, Django , Django REST , C# , Unity3D , Odoo
-- 🧠 Machine Learning: PyTorch, Tensorflow, Hugging Face , Sklearn
-- 🧪 Data Analysis: Pandas, NumPy, Matplotlib
+- 💻 Programming: Python, FastAPI , C# , Unity3D , Odoo , AWS , Docker 
+- 🧠 Machine Learning: PyTorch , Hugging Face , Sklearn , LangChain , LangGraph  , RAG 
+- 🧪 Data Analysis: Pandas, NumPy, Matplotlib 
 
 ### 📊 All-Time GitHub Stats ### 
 
 
-[![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=tugaahmed&include_all_commits=true&show_icons=true)](https://github.com/anuraghazra/github-readme-stats)
 [![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tugaahmed&layout=donut)](https://github.com/anuraghazra/github-readme-stats)
-###
-![GitHub Streak](https://nirzak-streak-stats.vercel.app/?user=TugaAhmed)
 
 
